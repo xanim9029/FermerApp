@@ -1,0 +1,12 @@
+.logo {
+  display: flex;
+  align-items: center;
+
+  gap: 0vw;
+}
+.logo img {
+}
+.logo p {
+  font-size: 2vw;
+  font-weight: 600;
+}

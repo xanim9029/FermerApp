@@ -1,0 +1,529 @@
+/* Carousel.css */
+@media (max-width: 575px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .carousel {
+    margin-top: 10px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    padding: 20px 0;
+  }
+
+  .carouselInner {
+    display: flex;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+    scroll-snap-type: x mandatory; /* Enable scroll snap */
+  }
+
+  .carouselInner::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+  }
+
+  .carouselItem {
+    flex: 0 0 80%;
+    margin: 0 8px;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    scroll-snap-align: center; /* Center align each item */
+  }
+
+  .carouselItem.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  .item {
+    border-radius: 30px;
+    width: 100px;
+    height: 350px;
+  }
+  .location {
+    margin-left: 25px;
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.7);
+  }
+  .comment {
+    margin-left: 25px;
+    font-size: 18px;
+    margin-top: 25px;
+    margin-right: 30px;
+  }
+
+  .item h2 {
+    font-size: 20px;
+    margin: 25px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+  }
+}
+@media (min-width: 576px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .carousel {
+    margin-top: 30px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    padding: 20px 0;
+  }
+
+  .carouselInner {
+    display: flex;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+    scroll-snap-type: x mandatory; /* Enable scroll snap */
+  }
+
+  .carouselInner::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+  }
+
+  .carouselItem {
+    flex: 0 0 80%;
+    margin: 0 10px;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    scroll-snap-align: center; /* Center align each item */
+  }
+
+  .carouselItem.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  .item {
+    border-radius: 50px;
+    width: 100px;
+    height: 350px;
+  }
+  .location {
+    margin-left: 30px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.7);
+  }
+  .comment {
+    margin-left: 30px;
+    font-size: 21px;
+    margin-top: 25px;
+    margin-right: 30px;
+  }
+
+  .item h2 {
+    font-size: 30px;
+    margin: 30px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .carousel {
+    margin-top: 30px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    padding: 20px 0;
+  }
+
+  .carouselInner {
+    display: flex;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+    scroll-snap-type: x mandatory; /* Enable scroll snap */
+  }
+
+  .carouselInner::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+  }
+
+  .carouselItem {
+    flex: 0 0 60%;
+    margin: 0 10px;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    scroll-snap-align: center; /* Center align each item */
+  }
+
+  .carouselItem.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  .item {
+    border-radius: 50px;
+    width: 100px;
+    height: 350px;
+  }
+  .location {
+    margin-left: 30px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.7);
+  }
+  .comment {
+    margin-left: 30px;
+    font-size: 21px;
+    margin-top: 15px;
+    margin-right: 30px;
+  }
+
+  .item h2 {
+    font-size: 30px;
+    margin: 30px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .carousel {
+    margin-top: 30px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    padding: 20px 0;
+  }
+
+  .carouselInner {
+    display: flex;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+    scroll-snap-type: x mandatory; /* Enable scroll snap */
+  }
+
+  .carouselInner::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+  }
+
+  .carouselItem {
+    flex: 0 0 40%;
+    margin: 0 10px;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    scroll-snap-align: center; /* Center align each item */
+  }
+
+  .carouselItem.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  .item {
+    border-radius: 50px;
+    width: 100px;
+    height: 350px;
+  }
+  .location {
+    margin-left: 25px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.7);
+  }
+  .comment {
+    margin-left: 25px;
+    font-size: 21px;
+    margin-top: 15px;
+    margin-right: 30px;
+  }
+
+  .item h2 {
+    font-size: 30px;
+    margin: 25px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .carousel {
+    margin-top: 30px;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    padding: 20px 0;
+  }
+
+  .carouselInner {
+    display: flex;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+    scroll-snap-type: x mandatory; /* Enable scroll snap */
+  }
+
+  .carouselInner::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+  }
+
+  .carouselItem {
+    flex: 0 0 29%;
+    margin: 0 10px;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.9);
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    scroll-snap-align: center; /* Center align each item */
+  }
+
+  .carouselItem img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 2px solid #ddd;
+  }
+
+  .carouselItem.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+  }
+
+  .carouselItem.next,
+  .carouselItem.prev {
+    opacity: 0.5;
+    visibility: visible;
+    transform: scale(0.95);
+  }
+
+  .carousel-caption {
+    padding: 20px;
+    text-align: left;
+  }
+
+  .carousel-caption h3 {
+    margin: 0;
+    font-size: 1.5em;
+  }
+
+  .carousel-caption p {
+    margin: 10px 0 0;
+    font-size: 1em;
+    color: #555;
+  }
+
+  .carouselButton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+
+  .carouselButton.prev {
+    left: 10px;
+  }
+
+  .carouselButton.next {
+    right: 10px;
+  }
+  .item {
+    border-radius: 50px;
+    width: 100px;
+    height: 370px;
+  }
+  .location {
+    margin-left: 30px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.7);
+  }
+  .comment {
+    margin-left: 30px;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-right: 30px;
+  }
+
+  .item h2 {
+    font-size: 30px;
+    margin: 30px;
+    margin-bottom: 5px;
+  }
+}
+
+// .container {
+//   display: flex;
+//   flex-direction: column;
+//   width: 100%;
+// }
+// .carousel {
+//   margin-top: 30px;
+//   position: relative;
+//   width: 100%;
+//   overflow: hidden;
+
+//   padding: 20px 0;
+// }
+
+// .carouselInner {
+//   display: flex;
+//   overflow-x: scroll;
+//   scroll-behavior: smooth;
+//   -webkit-overflow-scrolling: touch;
+//   width: 100%;
+//   scrollbar-width: none; /* Hide scrollbar for Firefox */
+//   scroll-snap-type: x mandatory; /* Enable scroll snap */
+// }
+
+// .carouselInner::-webkit-scrollbar {
+//   display: none; /* Hide scrollbar for Chrome, Safari, and Opera */
+// }
+
+// .carouselItem {
+//   flex: 0 0 40%;
+//   margin: 0 10px;
+//   transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+//   opacity: 0;
+//   visibility: hidden;
+//   transform: scale(0.9);
+//   background-color: #fff;
+//   border-radius: 15px;
+//   overflow: hidden;
+//   scroll-snap-align: center; /* Center align each item */
+// }
+
+// .carouselItem img {
+//   width: 100%;
+//   height: auto;
+//   display: block;
+//   border-bottom: 2px solid #ddd;
+// }
+
+// .carouselItem.active {
+//   opacity: 1;
+//   visibility: visible;
+//   transform: scale(1);
+// }
+
+// .carouselItem.next,
+// .carouselItem.prev {
+//   opacity: 0.5;
+//   visibility: visible;
+//   transform: scale(0.95);
+// }
+
+// .carousel-caption {
+//   padding: 20px;
+//   text-align: left;
+// }
+
+// .carousel-caption h3 {
+//   margin: 0;
+//   font-size: 1.5em;
+// }
+
+// .carousel-caption p {
+//   margin: 10px 0 0;
+//   font-size: 1em;
+//   color: #555;
+// }
+
+// .carouselButton {
+//   position: absolute;
+//   top: 50%;
+//   transform: translateY(-50%);
+//   background-color: rgba(0, 0, 0, 0.5);
+//   color: white;
+//   border: none;
+//   padding: 10px;
+//   cursor: pointer;
+//   z-index: 1000;
+// }
+
+// .carouselButton.prev {
+//   left: 10px;
+// }
+
+// .carouselButton.next {
+//   right: 10px;
+// }
+// .item {
+//   border-radius: 50px;
+//   width: 100px;
+//   height: 300px;
+// }
+// .item h2 {
+//   font-size: 30px;
+//   margin: 30px;
+//   margin-bottom: 5px;
+// }
+// .location {
+//   margin-left: 30px;
+//   font-size: 20px;
+//   color: rgba(0, 0, 0, 0.7);
+// }
+// .comment {
+//   margin-left: 30px;
+//   font-size: 21px;
+//   margin-top: 30px;
+//   margin-right: 30px;
+// }
